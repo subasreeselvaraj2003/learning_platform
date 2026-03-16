@@ -1,0 +1,1 @@
+ALTER TABLE lessons ADD COLUMN module_id BIGINT;
